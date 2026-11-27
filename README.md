@@ -1,16 +1,25 @@
-## Hi there 👋
+# Industrial Automation & IIoT
 
-<!--
-**Michxyz/Michxyz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electromechanical technician with a professional bachelor's degree in Industrial Automation and professional experience in industrial environments, including pharmaceutical manufacturing.
 
-Here are some ideas to get you started:
+Currently developing my software engineering skills with a focus on industrial applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical background
+
+- Industrial automation and electromechanics
+- Industrial maintenance and troubleshooting
+- PLC, SCADA and industrial communication
+- Python and object-oriented programming
+
+### Current learning focus
+
+- Python for industrial applications
+- MQTT and Unified Namespace (UNS)
+- Industrial data processing and monitoring
+- OT/IT integration
+
+### Featured repository
+
+[IIoT-focused Python exercises](https://github.com/Michxyz/IIoT_focused_python_exercises)
+
+A collection of practical Python exercises inspired by industrial use cases, including alarm management, data validation, production KPIs and MQTT topic normalization.
